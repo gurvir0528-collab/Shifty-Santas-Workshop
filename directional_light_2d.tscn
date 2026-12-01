@@ -1,5 +1,0 @@
-[gd_scene format=3 uid="uid://b0w34w41v5bh8"]
-
-[node name="DirectionalLight2D" type="DirectionalLight2D" unique_id=244651961]
-color = Color(0, 0, 0, 1)
-energy = 0.07
