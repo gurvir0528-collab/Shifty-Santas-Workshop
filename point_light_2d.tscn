@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cntjmgjmr2els"]
+
+[sub_resource type="Gradient" id="Gradient_hrl08"]
+offsets = PackedFloat32Array(0, 0.9784689, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_mtghi"]
+gradient = SubResource("Gradient_hrl08")
+fill = 1
+fill_from = Vector2(0.508547, 0.4957265)
+fill_to = Vector2(0.87606835, 0.16452992)
+
+[node name="PointLight2D" type="PointLight2D" unique_id=1443018693]
+z_index = -10
+scale = Vector2(0.9999998, 0.9999998)
+energy = 0.6
+texture = SubResource("GradientTexture2D_mtghi")
